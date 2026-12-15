@@ -70,7 +70,7 @@ Julia González Pérez
 
 GitHub Pages:
 
-https://juliaglezpez.github.io/portfolio/candem-rats.html
+https://juliaglezpez.github.io/portfolio/
 
 ## Uso de Inteligencia Artificial
 
