@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -82,6 +82,8 @@
                     Archivo integral de diseño
                     <br />
                     Julia González Pérez
+                    <br />
+                    Diseñadora estratégica
                   </p>
                 </div>
                 <p class="hero__explore">Explora el archivo →</p>
@@ -91,9 +93,9 @@
                 <div>
                   <span>Categorías</span>
 
-                  <p>Interior</p>
                   <p>Gráfico</p>
                   <p>Producto</p>
+                  <p>Interiores</p>
                 </div>
 
                 <div>
@@ -120,9 +122,11 @@
             </div>
 
             <div class="hero__cta">
-              <a href="grafico.html"> Proyectos gráficos </a>
+              <a href="grafico.html" class="hero__cta--grafico"> Gráfico → </a>
 
-              <a href="producto.html"> Proyectos de producto </a>
+              <a href="producto.html" class="hero__cta--producto"> Producto → </a>
+
+              <a href="interiores.html" class="hero__cta--interiores"> Interiores → </a>
             </div>
           </div>
         </div>
@@ -135,11 +139,28 @@
                 <h2 class="about__title">ABOUT</h2>
 
                 <p class="about__text">
-                  Diseñadora multidisciplinar interesada en la identidad visual,
-                  los objetos y los espacios. <br />Mi trabajo explora la
-                  relación entre concepto, sistema y materialidad a través de
-                  proyectos gráficos, de producto e interiores.
+                  Diseñadora estratégica. Trabajo entre lo gráfico, el producto
+                  y el espacio, y lo que más me interesa es lo que pasa entre
+                  ellos: conectar ideas de distintas disciplinas para construir
+                  sistemas y convertirlos en proyectos con sentido.
+                  <br /><br />
+                  Estudio Diseño en UEM Creative Campus (Madrid) y colaboro con
+                  DIMAD en proyectos gráficos, exposiciones y producción cultural.
                 </p>
+
+                <ul class="about__enlaces">
+                  <li>
+                    <a href="https://www.instagram.com/byjuliagp/" target="_blank" rel="noopener">Instagram →</a>
+                  </li>
+                  <li>
+                    <a href="mailto:juliaglezpez@gmail.com">Email →</a>
+                  </li>
+                  <!-- PENDIENTE: descomentar cuando existan los archivos / la URL
+                  <li><a href="docs/julia-gonzalez-cv.pdf" target="_blank" rel="noopener">CV (PDF) →</a></li>
+                  <li><a href="docs/julia-gonzalez-portfolio.pdf" target="_blank" rel="noopener">Portfolio (PDF) →</a></li>
+                  <li><a href="URL_LINKEDIN" target="_blank" rel="noopener">LinkedIn →</a></li>
+                  -->
+                </ul>
               </div>
             </div>
 
@@ -252,6 +273,8 @@
                   <form
                     id="formulario-contacto"
                     class="contacto__formulario"
+                    action=""
+                    method="POST"
                     novalidate
                   >
                     <div class="mb-4">
@@ -262,6 +285,7 @@
                       <input
                         type="text"
                         id="nombre"
+                        name="nombre"
                         class="form-control contacto__input"
                       />
 
@@ -274,6 +298,7 @@
                       <input
                         type="email"
                         id="email"
+                        name="email"
                         class="form-control contacto__input"
                       />
 
@@ -287,6 +312,7 @@
 
                       <textarea
                         id="mensaje"
+                        name="mensaje"
                         rows="5"
                         class="form-control contacto__input"
                       ></textarea>
@@ -297,6 +323,13 @@
                     <button type="submit" class="contacto__boton">
                       Enviar →
                     </button>
+
+                    <p
+                      id="contacto-estado"
+                      class="contacto__estado"
+                      role="status"
+                      aria-live="polite"
+                    ></p>
                   </form>
                 </div>
               </div>
@@ -314,9 +347,9 @@
             <p class="footer__nombre">ARCHIVO_01</p>
 
             <p class="footer__descripcion">
-              @byjuliagp
+              <a href="https://www.instagram.com/byjuliagp/" target="_blank" rel="noopener">@byjuliagp</a>
               <br />
-              juliaglezpez@gmail.com
+              <a href="mailto:juliaglezpez@gmail.com">juliaglezpez@gmail.com</a>
             </p>
           </div>
         </div>
