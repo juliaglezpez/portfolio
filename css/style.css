@@ -59,7 +59,8 @@ body {
 
 .hero__title {
   font-family: var(--typo-titulo);
-  font-size: var(--tf-hero);
+  /* Escala con la ventana para que se lea entero "ARC_01" (antes se cortaba el 1) */
+  font-size: min(var(--tf-hero), 14vw);
   line-height: 0.9;
   padding-bottom: var(--pm-l);
   margin-bottom: var(--pm-s);
@@ -128,7 +129,7 @@ body {
 
 .hero__cta {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--pm-m);
   margin-top: var(--pm-s);
 }
@@ -146,11 +147,16 @@ body {
   transition: var(--animacion);
 }
 
-.hero__cta a:first-child {
+/* Cada acceso lleva el color de su disciplina */
+.hero__cta a.hero__cta--grafico {
+  background-color: var(--color-grafico);
+}
+
+.hero__cta a.hero__cta--producto {
   background-color: var(--color-producto);
 }
 
-.hero__cta a:last-child {
+.hero__cta a.hero__cta--interiores {
   background-color: var(--color-interiores);
 }
 
@@ -369,7 +375,44 @@ body {
   font-family: var(--typo-texto);
 }
 
+.about__enlaces {
+  list-style: none;
+  padding: 0;
+  margin: var(--pm-m) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  text-transform: uppercase;
+}
+
+.about__enlaces a,
+.footer__descripcion a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
+.contacto__estado {
+  margin: var(--pm-s) 0 0;
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+}
+
 /*RESPONSIVE*/
+@media (max-width: 1199px) {
+  .hero__cta {
+    grid-template-columns: 1fr;
+    gap: var(--pm-s);
+  }
+
+  .hero__cta a {
+    min-height: auto;
+    padding: var(--pm-m);
+  }
+}
+
 @media (max-width: 768px) {
   /*HERO*/
   .hero__info,
@@ -390,6 +433,31 @@ body {
 
   .hero__watermark {
     display: none;
+  }
+
+  .hero__metadata {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--pm-m) var(--pm-l);
+  }
+
+  .hero__description {
+    width: 100%;
+  }
+
+  .hero__cta {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__cta a {
+    min-height: auto;
+    padding: var(--pm-m);
+  }
+
+  .proyectos__cabecera {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--pm-s);
   }
 
   /*CONTACTO*/

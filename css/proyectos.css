@@ -70,7 +70,8 @@
 
 .proyecto__titulo {
   font-family: var(--typo-titulo);
-  font-size: var(--tf-proyectos);
+  /* Escala con la ventana para que no se corten títulos largos como KABELCROW */
+  font-size: min(var(--tf-proyectos), 7vw);
   line-height: 0.9;
   text-transform: uppercase;
   margin-bottom: var(--pm-xl);

@@ -25,6 +25,14 @@
   border-bottom: var(--border);
 }
 
+/* En escritorio el título ocupa media pantalla: se reduce para que
+   PRODUCTO e INTERIORES no se corten */
+@media (min-width: 992px) {
+  .categoria__titulo {
+    font-size: min(14rem, 10.5vw);
+  }
+}
+
 .categoria__metadatos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
