@@ -1,9 +1,9 @@
 const proyectos = [
   {
-    titulo: "AirStream",
+    titulo: "Airstream",
     categoria: "residencial",
     imagen: "img/cards/airmax.png",
-    pagina: "airmax.html",
+    pagina: "Airstream.html",
   },
 
   {
