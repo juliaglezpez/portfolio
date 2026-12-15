@@ -1,0 +1,333 @@
+/*=====================================================
+  PÁGINAS DE PROCESO (diseño estratégico)
+  Debajo de la cabecera: sobre el proyecto, la pregunta,
+  el giro, cómo se llegó a la propuesta y la propuesta.
+  Cada proyecto define su paleta en .proceso--nombre.
+=====================================================*/
+
+.proceso--otty {
+  --p-oscuro: #13213c;
+  --p-acento: #e8473b;
+  --p-suave: #f6c9c9;
+  --p-claro: #f9f0eb;
+}
+
+.proceso--juntos {
+  --p-oscuro: #02007f;
+  --p-acento: #02007f;
+  --p-suave: #c9c8ff;
+  --p-claro: #e3e3ff;
+}
+
+.proceso {
+  padding: 0 var(--pm-xl);
+}
+
+.proceso__seccion {
+  padding: var(--pm-xl) 0;
+  border-top: var(--border);
+}
+
+.proceso__num {
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  text-transform: uppercase;
+  color: var(--color-estrategico);
+  margin-bottom: var(--pm-m);
+}
+
+.proceso__texto {
+  font-family: var(--typo-texto);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 62ch;
+  margin: 0 0 var(--pm-m);
+}
+
+/* Sobre el proyecto + la pregunta */
+.proceso__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--pm-l);
+  align-items: stretch;
+}
+
+.proceso__pregunta {
+  background-color: var(--p-oscuro);
+  color: var(--p-claro);
+  border-radius: var(--radius);
+  padding: var(--pm-l);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--pm-m);
+}
+
+.proceso__pregunta .proceso__num {
+  color: var(--p-suave);
+  margin: 0;
+}
+
+.proceso__pregunta-texto {
+  font-family: var(--typo-titulo);
+  font-size: clamp(1.7rem, 2.8vw, 2.8rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.proceso__pregunta-texto em {
+  font-style: normal;
+  color: var(--p-acento);
+}
+
+.proceso--juntos .proceso__pregunta-texto em {
+  color: var(--p-suave);
+}
+
+.proceso__dato-contexto {
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  line-height: 1.6;
+  opacity: 0.85;
+  margin: 0;
+}
+
+/* El giro */
+.proceso__giro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px minmax(0, 1fr);
+}
+
+.proceso__giro > div {
+  border-radius: var(--radius);
+  padding: var(--pm-l);
+}
+
+.proceso__antes {
+  border: var(--border);
+}
+
+.proceso__antes .proceso__giro-frase {
+  text-decoration: line-through;
+  text-decoration-thickness: 4px;
+  opacity: 0.55;
+}
+
+.proceso__despues {
+  background-color: var(--p-acento);
+  color: #fff;
+}
+
+.proceso__giro .proceso__flecha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-family: var(--typo-titulo);
+  font-size: 3rem;
+}
+
+.proceso__giro h3 {
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  text-transform: uppercase;
+  margin-bottom: var(--pm-s);
+}
+
+.proceso__giro-frase {
+  font-family: var(--typo-titulo);
+  font-size: clamp(2rem, 3.6vw, 3.4rem);
+  line-height: 1;
+  text-transform: uppercase;
+  margin-bottom: var(--pm-m);
+}
+
+.proceso__giro p:last-child {
+  font-family: var(--typo-texto);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Imágenes del material real */
+.proceso__figura {
+  margin: var(--pm-l) 0 0;
+}
+
+.proceso__figura img {
+  width: 100%;
+  display: block;
+  border: var(--border);
+  border-radius: var(--radius);
+}
+
+.proceso__figura figcaption,
+.proceso__mosaico figcaption {
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  margin-top: var(--pm-s);
+  opacity: 0.75;
+}
+
+/* Pasos */
+.proceso__pasos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--pm-m);
+}
+
+.proceso__paso {
+  border: var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.proceso__paso img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: var(--border);
+  display: block;
+}
+
+.proceso__paso-info {
+  padding: var(--pm-m);
+}
+
+.proceso__paso-num {
+  font-family: var(--typo-texto);
+  font-size: var(--tf-detalle);
+  color: var(--color-estrategico);
+}
+
+.proceso__paso h3 {
+  font-family: var(--typo-titulo);
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  margin: 0.2rem 0 0.4rem;
+}
+
+.proceso__paso-dato {
+  font-family: var(--typo-titulo);
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--p-acento);
+}
+
+.proceso__paso p {
+  font-family: var(--typo-texto);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  margin: 0.4rem 0 0;
+}
+
+/* La propuesta, a sangre con los colores del proyecto */
+.proceso__propuesta {
+  background-color: var(--p-oscuro);
+  color: var(--p-claro);
+  margin: 0 calc(-1 * var(--pm-xl));
+  padding: var(--pm-xl);
+  border-top: 0;
+}
+
+.proceso__propuesta .proceso__num {
+  color: var(--p-suave);
+}
+
+.proceso__propuesta-cabecera {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--pm-xl);
+  align-items: center;
+  margin-bottom: var(--pm-xl);
+}
+
+.proceso__propuesta-cabecera img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: var(--radius);
+}
+
+.proceso__propuesta-cabecera p {
+  font-family: var(--typo-texto);
+  line-height: 1.7;
+}
+
+.proceso__nota {
+  border-left: 4px solid var(--p-acento);
+  padding-left: var(--pm-m);
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.proceso--juntos .proceso__nota {
+  border-left-color: var(--p-suave);
+}
+
+.proceso__mosaico {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--pm-m);
+}
+
+.proceso__mosaico figure {
+  margin: 0;
+  grid-column: span 2;
+}
+
+.proceso__mosaico figure:first-child {
+  grid-column: span 4;
+  grid-row: span 2;
+}
+
+.proceso__mosaico img {
+  width: 100%;
+  display: block;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 768px) {
+  .proceso {
+    padding: 0 var(--pm-m);
+  }
+
+  .proceso__intro,
+  .proceso__giro,
+  .proceso__propuesta-cabecera {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .proceso__giro .proceso__flecha {
+    transform: rotate(90deg);
+    height: 50px;
+  }
+
+  .proceso__pasos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .proceso__propuesta {
+    margin: 0 calc(-1 * var(--pm-m));
+    padding: var(--pm-l) var(--pm-m);
+  }
+
+  .proceso__mosaico {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .proceso__mosaico figure,
+  .proceso__mosaico figure:first-child {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+
+  .proceso__mosaico figure:first-child {
+    grid-column: span 2;
+  }
+}

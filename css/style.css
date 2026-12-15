@@ -7,6 +7,7 @@
 
 @import url("categorias.css");
 @import url("proyectos.css");
+@import url("proceso.css");
 
 body {
   background-color: var(--color-fondo);
@@ -129,7 +130,7 @@ body {
 
 .hero__cta {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--pm-m);
   margin-top: var(--pm-s);
 }
@@ -158,6 +159,11 @@ body {
 
 .hero__cta a.hero__cta--interiores {
   background-color: var(--color-interiores);
+}
+
+.hero__cta a.hero__cta--estrategico {
+  background-color: var(--color-estrategico);
+  color: var(--color-estrategico-texto);
 }
 
 /*ABOUT*/
@@ -263,6 +269,18 @@ body {
 
 .proyectos__banner--interiores {
   background-color: var(--color-interiores);
+}
+
+.proyectos__banner--estrategico {
+  background-color: var(--color-estrategico);
+}
+
+.proyectos__banner--estrategico .proyectos__contenido {
+  color: var(--color-estrategico-texto);
+}
+
+.proyectos__banner--estrategico .proyectos__linea {
+  background-color: var(--color-estrategico-texto);
 }
 .proyectos__contenido {
   color: var(--color-fondo);

@@ -263,6 +263,20 @@
   background-color: var(--color-interiores);
 }
 
+.categoria__estrategico .categoria__enfoque,
+.categoria__estrategico .proyecto__tarjeta,
+.categoria__estrategico .categoria__nav-btn.activo,
+.categoria__estrategico .filtro.activo {
+  background-color: var(--color-estrategico);
+}
+
+.categoria__estrategico .categoria__enfoque-contenido,
+.categoria__estrategico .proyecto__contenido,
+.categoria__estrategico .categoria__nav-btn.activo,
+.categoria__estrategico .filtro.activo {
+  color: var(--color-estrategico-texto);
+}
+
 /*RESPONSIVE*/
 
 @media (max-width: 768px) {
@@ -335,5 +349,12 @@
     width: 100%;
     height: 300px;
     object-fit: cover;
+  }
+}
+
+/* ESTRATÉGICO es más largo que el resto de títulos de categoría */
+@media (min-width: 992px) {
+  .categoria__estrategico .categoria__titulo {
+    font-size: min(14rem, 9vw);
   }
 }

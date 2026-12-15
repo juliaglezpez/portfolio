@@ -13,6 +13,9 @@
   --color-grafico: #14488c;
   --color-interiores: #07532c;
   --color-producto: #bf2121;
+  /* Diseño estratégico: cuarto color del sistema (cambiar solo aquí) */
+  --color-estrategico: #5a2d82;
+  --color-estrategico-texto: var(--color-fondo);
 
   /*============
   TIPOGRAFÍA
