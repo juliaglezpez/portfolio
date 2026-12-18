@@ -1,7 +1,7 @@
 const proyectos = [
   {
     titulo: "Washi",
-    categoria: "mobiliario",
+    categoria: "iluminación",
     imagen: "img/cards/washi.png",
     pagina: "washi.html",
   },
