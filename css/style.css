@@ -24,7 +24,8 @@ body {
 
 .hero__header {
   display: grid;
-  grid-template-columns: 3fr 1fr;
+  /* Una sola columna: el título ocupa todo el ancho y los metadatos van debajo */
+  grid-template-columns: 1fr;
   gap: 2rem;
   position: relative;
   z-index: 2;
@@ -61,7 +62,7 @@ body {
 .hero__title {
   font-family: var(--typo-titulo);
   /* Escala con la ventana para que se lea entero "ARC_01" (antes se cortaba el 1) */
-  font-size: min(var(--tf-hero), 14vw);
+  font-size: min(var(--tf-hero), 20vw);
   line-height: 0.9;
   padding-bottom: var(--pm-l);
   margin-bottom: var(--pm-s);
@@ -87,10 +88,11 @@ body {
 }
 
 .hero__metadata {
-  margin-top: var(--pm-xl);
+  margin-top: var(--pm-l);
   display: flex;
-  flex-direction: column;
-  gap: var(--pm-xl);
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--pm-m) var(--pm-xl);
   font-family: var(--typo-texto);
 }
 
@@ -446,7 +448,7 @@ body {
   }
 
   .hero__title {
-    font-size: clamp(4rem, 20vw, 7rem);
+    font-size: clamp(4rem, 26vw, 10rem);
   }
 
   .hero__watermark {
